@@ -1,1 +1,1 @@
-personal notes for some of my projects, open-sourced
+personal notes for some of my projects
