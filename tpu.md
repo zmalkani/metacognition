@@ -163,4 +163,18 @@ would be.
 - still do not understand systolic arrays. will consult UDL for that soon
 - FPGA is making more sense too, new way of describing it is that it is coding breadboard logic gates
 	- this also creates many new opportunities for prototyping on the way to solving XOR, in that 
+
+fpga resources by alchitry:
+ - intro to fpga: https://www.youtube.com/watch?v=-qpfv8KLXOk
+ - first fpga project: https://www.youtube.com/watch?v=qs5OUNB868Q
+ - IO https://www.youtube.com/watch?v=dnk6_uN5UyE
+
+*dec 22 1:03pm*
+been a minute, learning a bit about fpga matrix multiplication. basically looks smthn like this in 
+python:
+
+for i in range(n):
+	for j in range(n):
+		for k in range(n):
+			C[i][j] += A[i][k] * B[k][j]
  
